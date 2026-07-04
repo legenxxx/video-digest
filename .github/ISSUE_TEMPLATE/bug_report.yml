@@ -1,0 +1,45 @@
+name: Bug report
+description: Something didn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you run, and what went wrong?
+      placeholder: |
+        Command: scripts/video-digest.sh ...
+        Expected: ...
+        Got: ...
+    validations:
+      required: true
+  - type: textarea
+    id: deps
+    attributes:
+      label: Dependency report
+      description: Paste the output of `scripts/check-deps.sh`.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS / version
+      placeholder: "macOS 14.5 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: input
+    id: ffmpeg
+    attributes:
+      label: ffmpeg version
+      placeholder: "output of: ffmpeg -version | head -1"
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Any warnings/errors printed to the terminal.
+      render: shell
+    validations:
+      required: false

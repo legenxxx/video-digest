@@ -1,0 +1,17 @@
+# output
+video-digest-out/
+*.digest-out/
+
+# local dev notes (never published)
+.dev/
+
+# compiled OCR helper (built at runtime into the cache dir, never in-repo)
+scripts/ocr_vision
+scripts/ocr_vision.dSYM/
+
+# python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
