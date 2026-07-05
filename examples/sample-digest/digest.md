@@ -7,7 +7,7 @@
 | source | `sample.mp4` |
 | duration | 0:04 |
 | montages | 1 contact sheet(s) in `montage/` |
-| generated | 2026-07-04 17:30 |
+| generated | 2026-07-05 08:39 |
 
 ## Transcript
 

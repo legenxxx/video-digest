@@ -38,7 +38,12 @@ This is a video digest test, visit example.com for details.
 video-digest test https://example.com @videodigest
 ```
 
-Plus a `montage/` folder of contact sheets so you can see the whole clip at a glance.
+Plus a `montage/` folder of contact sheets so you can see the whole clip at a glance:
+
+<p align="center">
+  <img src="examples/sample-digest/montage/montage_01.jpg" alt="Contact-sheet montage covering the whole clip; each row is a different point in the timeline" width="620">
+  <br><sub>A contact sheet from the example clip — each row is a different point in the timeline.</sub>
+</p>
 
 ## Why
 
